@@ -140,10 +140,12 @@
       <a href="{{ "/guide/" | relLangURL }}">使い方</a>
       <a href="{{ "/privacy/" | relLangURL }}">プライバシー</a>
       <a href="{{ "/support/" | relLangURL }}">サポート</a>
+      {{ with .Site.Params.githubUrl }}<a href="{{ . }}" rel="noopener">GitHub</a>{{ end }}
       {{ else }}
       <a href="{{ "/guide/" | relLangURL }}">Guide</a>
       <a href="{{ "/privacy/" | relLangURL }}">Privacy</a>
       <a href="{{ "/support/" | relLangURL }}">Support</a>
+      {{ with .Site.Params.githubUrl }}<a href="{{ . }}" rel="noopener">GitHub</a>{{ end }}
       {{ end }}
     </nav>
   </header>
@@ -154,8 +156,10 @@
     <span>© {{ now.Year }} {{ .Site.Params.company }}</span>
     <a href="{{ "/privacy/" | relLangURL }}">{{ if eq .Site.Language.Lang "ja" }}プライバシーポリシー{{ else }}Privacy Policy{{ end }}</a>
     <a href="mailto:{{ .Site.Params.contact }}">{{ .Site.Params.contact }}</a>
+    {{ with .Site.Params.githubUrl }}<a href="{{ . }}" rel="noopener">{{ if eq $.Site.Language.Lang "ja" }}ソースコード (GitHub){{ else }}Source on GitHub{{ end }}</a>{{ end }}
+    {{ with .Site.Params.license }}<span>{{ if $.Site.Params.licenseUrl }}<a href="{{ $.Site.Params.licenseUrl }}" rel="noopener license">{{ . }}</a>{{ else }}{{ . }}{{ end }} {{ if eq $.Site.Language.Lang "ja" }}ライセンス{{ else }}licensed{{ end }}</span>{{ end }}
     <span class="langs">
-      {{ range .AllTranslations }}<a href="{{ .Permalink }}">{{ .Language.LanguageName }}</a>&nbsp;{{ end }}
+      {{ range .AllTranslations }}<a href="{{ .RelPermalink }}">{{ .Language.LanguageName }}</a>&nbsp;{{ end }}
     </span>
   </footer>
 </div>

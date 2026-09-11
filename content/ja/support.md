@@ -22,3 +22,10 @@ url: /ja/support/
 
 **privacy@iotone.io** まで、アプリのバージョン(スプラッシュ表示)と、
 接続の問題の場合は無線機の型番を添えてご連絡ください。
+
+## ソースコードとライセンス
+
+Meshmore XR はオープンソースです。コードは
+[meshmore-sns リポジトリ](https://github.com/IoTone/meshmore-sns/tree/main/meshmore-xr)
+にあり、**MIT (X11) ライセンス**で公開しています。著作権表示を残す限り、
+商用・非商用を問わず自由に利用・改変・配布できます。

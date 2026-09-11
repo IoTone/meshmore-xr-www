@@ -113,4 +113,4 @@ noted in the app's release notes. Continued use after a change is acceptance.
 
 ## Contact
 
-IoTone, Inc. · <privacy@iotone.io> · https://meshmorexr.iotj.cc
+IoTone, Inc. · <privacy@iotone.io> · https://meshmore-xr-www.pages.dev

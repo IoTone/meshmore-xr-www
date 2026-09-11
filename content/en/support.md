@@ -27,3 +27,10 @@ in its ABOUT screen, in Japanese.
 
 Email **privacy@iotone.io** with the app version (shown on the splash and in
 SETUP → ABOUT) and, if it is a connection issue, your radio model.
+
+## Source and license
+
+Meshmore XR is open source. The code lives in the
+[meshmore-sns repository](https://github.com/IoTone/meshmore-sns/tree/main/meshmore-xr)
+and is released under the **MIT (X11) License** — use it, modify it, ship it,
+commercially or otherwise, as long as the copyright notice travels with it.

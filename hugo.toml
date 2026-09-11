@@ -1,4 +1,11 @@
-# Meshmore XR — meshmorexr.iotj.cc
+# Meshmore XR
+#
+# LIVE AT meshmore-xr-www.pages.dev (Cloudflare Pages).
+# baseURL is what Hugo writes into sitemap.xml, the RSS feeds and every
+# absolute reference, so it must be the address the site is actually served
+# from — not the one we intend to use later. When meshmorexr.iotj.cc is
+# pointed at Cloudflare, change this line and the two in content/*/privacy.md
+# in the same commit.
 #
 # TEMPLATE-FIRST: the layouts/ here are a deliberately minimal, self-contained
 # placeholder (no external theme, no JS, no webfonts, nothing fetched) so the
@@ -6,7 +13,7 @@
 # drop the theme in and delete layouts/; the content/ tree is the part that
 # stays.
 
-baseURL = "https://meshmorexr.iotj.cc/"
+baseURL = "https://meshmore-xr-www.pages.dev/"
 title = "Meshmore XR"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
@@ -30,6 +37,10 @@ enableRobotsTXT = true
   tagline = "The mesh, around you."
   contact = "privacy@iotone.io"
   company = "IoTone, Inc."
+  # Source code for the app lives in the meshmore-sns monorepo.
+  githubUrl = "https://github.com/IoTone/meshmore-sns/tree/main/meshmore-xr"
+  license = "MIT"
+  licenseUrl = "https://github.com/IoTone/meshmore-sns/blob/main/LICENSE"
   # Filled in when the distribution channel is decided.
   downloadUrl = ""
 
